@@ -2,6 +2,8 @@
 
 Eigenständige Home Assistant Lovelace Card für **LED-Bänder** (optimiert für Govee LED Strip Lights) im Stil der Modern-Karten.
 
+![Modern LED Strip Card – dunkles Design](modern-led-strip-dunkel.png)
+
 ## Features
 
 - **Kopf mit Farbverlauf** – der Schein oben links folgt der aktiven Lichtfarbe und wird mit der Helligkeit heller
